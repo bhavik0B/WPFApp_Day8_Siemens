@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\WpfApp_Day08_Siemens\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{168513D4-14FA-422C-8398-0A47692628ED}|WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens.csproj|c:\\users\\admin\\source\\repos\\wpfapp_day08_siemens\\wpfapp_day08_siemens\\04productdml.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{168513D4-14FA-422C-8398-0A47692628ED}|WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens.csproj|solutionrelative:wpfapp_day08_siemens\\04productdml.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{168513D4-14FA-422C-8398-0A47692628ED}|WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens.csproj|c:\\users\\admin\\source\\repos\\wpfapp_day08_siemens\\wpfapp_day08_siemens\\04productdml.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{168513D4-14FA-422C-8398-0A47692628ED}|WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens.csproj|solutionrelative:wpfapp_day08_siemens\\04productdml.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{168513D4-14FA-422C-8398-0A47692628ED}|WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens.csproj|c:\\users\\admin\\source\\repos\\wpfapp_day08_siemens\\wpfapp_day08_siemens\\models\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{168513D4-14FA-422C-8398-0A47692628ED}|WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens.csproj|solutionrelative:wpfapp_day08_siemens\\models\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{168513D4-14FA-422C-8398-0A47692628ED}|WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens.csproj|c:\\users\\admin\\source\\repos\\wpfapp_day08_siemens\\wpfapp_day08_siemens\\03tabledata.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{168513D4-14FA-422C-8398-0A47692628ED}|WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens.csproj|solutionrelative:wpfapp_day08_siemens\\03tabledata.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{168513D4-14FA-422C-8398-0A47692628ED}|WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens.csproj|c:\\users\\admin\\source\\repos\\wpfapp_day08_siemens\\wpfapp_day08_siemens\\03tabledata.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{168513D4-14FA-422C-8398-0A47692628ED}|WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens.csproj|solutionrelative:wpfapp_day08_siemens\\03tabledata.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{168513D4-14FA-422C-8398-0A47692628ED}|WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens.csproj|c:\\users\\admin\\source\\repos\\wpfapp_day08_siemens\\wpfapp_day08_siemens\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{168513D4-14FA-422C-8398-0A47692628ED}|WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens.csproj|solutionrelative:wpfapp_day08_siemens\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{168513D4-14FA-422C-8398-0A47692628ED}|WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens.csproj|c:\\users\\admin\\source\\repos\\wpfapp_day08_siemens\\wpfapp_day08_siemens\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{168513D4-14FA-422C-8398-0A47692628ED}|WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens.csproj|solutionrelative:wpfapp_day08_siemens\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "04ProductDML.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens\\04ProductDML.xaml",
+              "RelativeDocumentMoniker": "WpfApp_Day08_Siemens\\04ProductDML.xaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens\\04ProductDML.xaml",
+              "RelativeToolTip": "WpfApp_Day08_Siemens\\04ProductDML.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T09:35:27.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "03TableData.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens\\03TableData.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp_Day08_Siemens\\03TableData.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens\\03TableData.xaml.cs",
+              "RelativeToolTip": "WpfApp_Day08_Siemens\\03TableData.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAADwvx4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:13:25.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "03TableData.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens\\03TableData.xaml",
+              "RelativeDocumentMoniker": "WpfApp_Day08_Siemens\\03TableData.xaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens\\03TableData.xaml",
+              "RelativeToolTip": "WpfApp_Day08_Siemens\\03TableData.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T07:09:57.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens\\Models\\ProductService.cs",
+              "RelativeDocumentMoniker": "WpfApp_Day08_Siemens\\Models\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens\\Models\\ProductService.cs",
+              "RelativeToolTip": "WpfApp_Day08_Siemens\\Models\\ProductService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwBEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:22:18.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "04ProductDML.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens\\04ProductDML.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp_Day08_Siemens\\04ProductDML.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens\\04ProductDML.xaml.cs*",
+              "RelativeToolTip": "WpfApp_Day08_Siemens\\04ProductDML.xaml.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:53:31.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens\\Model1.edmx",
+              "RelativeDocumentMoniker": "WpfApp_Day08_Siemens\\Model1.edmx",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "WpfApp_Day08_Siemens\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-01-21T07:05:42.694Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens\\App.xaml",
+              "RelativeDocumentMoniker": "WpfApp_Day08_Siemens\\App.xaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WpfApp_Day08_Siemens\\WpfApp_Day08_Siemens\\App.xaml",
+              "RelativeToolTip": "WpfApp_Day08_Siemens\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T04:26:21.226Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
